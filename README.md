@@ -1,6 +1,6 @@
  Hello, I’m Wohiba Mohammedreshid 👋
 
-I’m a third-year **Software Engineering student at Haramaya University, Ethiopia**, with a strong interest in building practical, accessible, and impactful software solutions.
+I’m a fourth-year **Software Engineering student at Haramaya University, Ethiopia**, with a strong interest in building practical, accessible, and impactful software solutions.
 
  About Me
 
