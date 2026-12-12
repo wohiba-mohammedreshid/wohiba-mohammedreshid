@@ -1,41 +1,38 @@
-Hello everyone!
+ Hello, I’m Wohiba Mohammedreshid 👋
 
-My name is **Wohiba Mohammedreshid**, and I am a third-year Software Engineering student at Haramaya University, Ethiopia.
+I’m a third-year **Software Engineering student at Haramaya University, Ethiopia**, with a strong interest in building practical, accessible, and impactful software solutions.
 
-I am an aspiring **Full-Stack Developer and AI & Machine Learning Enthusiast** with a strong interest in building practical, user-friendly, and impactful software solutions.
+ About Me
 
-**What can I do?**
+I’m an aspiring **Full-Stack Developer** and **AI/ML enthusiast** who enjoys transforming ideas into complete applications. My experience includes user interface development, API design, database management, authentication, and end-to-end software implementation.
 
-I have experience with web development, including:
-- **Frontend:** HTML, CSS, JavaScript, React, and Next.js.
-- **Backend:** Node.js, Express.js, REST APIs, and authentication.
-- **Databases:** MongoDB, PostgreSQL, MySQL, and Firebase Firestore.
-- **Programming:** Python, JavaScript, TypeScript, and PHP.
-- **Tools:** Git, GitHub, VS Code, and Postman.
+I am committed to continuous learning and exploring technologies that solve real-world problems.
 
-I have also worked on projects such as Student Management Systems, Passenger Booking Systems, Skill Swap platforms, and other web-based applications.
+Technical Skills
 
-## Projects
-My portfolio show case
-https://wohiba-mohammedreshid-30y9.onrender.com/
-https://portfolios-cjdg.onrender.com/
+- **Frontend:** HTML, CSS, JavaScript, React, and Next.js
+- **Backend:** Node.js, Express.js, REST APIs, and Authentication
+- **Databases:** MongoDB, PostgreSQL, MySQL, and Firebase Firestore
+- **Programming Languages:** Python, JavaScript, TypeScript, and PHP
+- **Developer Tools:** Git, GitHub, VS Code, and Postman
+- **Currently Exploring:** React Native, Expo, Flutter, Data Analysis, Machine Learning, and Artificial Intelligence
 
-- [Student Management System](https://github.com/wohiba-mohammedreshid/Student-management-system) — A student management system project.
-- https://github.com/wohiba-mohammedreshid/academic-registration-system.git
-https://github.com/wohiba-mohammedreshid/My-E-Commerce.git
+Featured Projects
 
-**What am I currently learning?**
+- [Student Management System](https://github.com/wohiba-mohammedreshid/Student-management-system) — A system for managing student information and academic records.
+- [Academic Registration System](https://github.com/wohiba-mohammedreshid/academic-registration-system) — A web application designed to simplify academic registration workflows.
+- [E-Commerce Application](https://github.com/wohiba-mohammedreshid/My-E-Commerce) — A full-stack e-commerce platform.
+- [Portfolio Showcase](https://wohiba-mohammedreshid-30y9.onrender.com/)
+- [Additional Portfolio](https://portfolios-cjdg.onrender.com/)
 
-I am currently expanding my skills beyond web development into mobile application development. My learning journey includes React Native, Expo, and Flutter.
+Current Focus
 
-I am also interested in Artificial Intelligence and Machine Learning. My goal is to strengthen my Python skills and gradually advance into data analysis, data science, machine learning, and AI-powered application development.
+I am expanding beyond web development into **mobile application development** and strengthening my skills in **Python, data analysis, data science, machine learning, and AI-powered applications**.
 
-**What is my goal?**
+ Career Goal
 
-My goal is to become a well-rounded software engineer who can develop complete applications, from designing user interfaces to building backend systems and integrating intelligent features.
+My goal is to become a versatile Software Engineer capable of designing intuitive interfaces, developing reliable backend systems, working with databases, and integrating intelligent features into complete applications.
 
-I enjoy learning new technologies, solving problems, building projects, and continuously improving my technical skills.
+I’m always open to internship opportunities, collaborative projects, open-source contributions, and roles that support my professional growth.
 
-I am always open to opportunities where I can learn, collaborate, contribute, and grow as a software developer.
-
-Thank you!
+Thank you for visiting my profile!
