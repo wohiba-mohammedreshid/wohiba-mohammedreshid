@@ -15,6 +15,12 @@ I have experience with web development, including:
 
 I have also worked on projects such as Student Management Systems, Passenger Booking Systems, Skill Swap platforms, and other web-based applications.
 
+## Projects
+My portfolio show case
+https://portfolios-cjdg.onrender.com/
+
+- [Student Management System](https://github.com/wohiba-mohammedreshid/Student-management-system) — A student management system project.
+
 **What am I currently learning?**
 
 I am currently expanding my skills beyond web development into mobile application development. My learning journey includes React Native, Expo, and Flutter.
