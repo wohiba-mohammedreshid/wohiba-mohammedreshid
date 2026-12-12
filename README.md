@@ -21,6 +21,8 @@ https://wohiba-mohammedreshid-30y9.onrender.com/
 https://portfolios-cjdg.onrender.com/
 
 - [Student Management System](https://github.com/wohiba-mohammedreshid/Student-management-system) — A student management system project.
+- https://github.com/wohiba-mohammedreshid/academic-registration-system.git
+https://github.com/wohiba-mohammedreshid/My-E-Commerce.git
 
 **What am I currently learning?**
 
